@@ -1,0 +1,41 @@
+<div id="bg" class="gray-bg">
+
+  @if (istrue) {
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="card gray-card text-center">
+
+        <h2 class="fw-bold mb-3 gray-title">
+          {{ userName.first }}
+        </h2>
+
+        <img
+          class="gray-img mb-4"
+          [src]="image"
+          alt="User Image"
+        />
+
+        <button class="btn gray-btn w-100" (click)="btnclick()">
+          Next →
+        </button>
+
+      </div>
+    </div>
+  }
+
+  @else {
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+      <div class="card gray-card text-center">
+
+        <h5 class="mb-4 gray-subtitle">
+          Tap to load a random user
+        </h5>
+
+        <button class="btn gray-btn w-100" (click)="btnclick()">
+          Click
+        </button>
+
+      </div>
+    </div>
+  }
+
+</div>
